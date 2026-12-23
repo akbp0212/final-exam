@@ -1,3 +1,5 @@
+# Arshia Akbaripour
+
 class Student:
     # الف) سازنده کلاس
     def __init__(self, name, student_id):
@@ -38,8 +40,8 @@ class Student:
 
 
 # و) تست برنامه
-s1 = Student("علی رضایی", "401123456")
-s2 = Student("سارا محمدی", "401654321")
+s1 = Student(" حامد سلطانی", "401123456")
+s2 = Student("فرزاد محمدی", "401654321")
 
 s1.add_grade(18)
 s1.add_grade(15.5)
